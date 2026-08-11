@@ -2,7 +2,7 @@
 
 ## Problem
 
-Online ebook platforms (like McGraw-Hill Education) lock content behind DRM — you can read in the browser but can't download or print pages. Manually screenshotting hundreds of pages is tedious and error-prone, especially when the process gets interrupted.
+Online ebook platforms lock content behind DRM — you can read in the browser but can't download or print pages. Manually screenshotting hundreds of pages is tedious and error-prone, especially when the process gets interrupted.
 
 ## Approach
 
